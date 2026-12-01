@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.db
+*.db-*
+*.xlsx
+.env
+.streamlit/secrets.toml
